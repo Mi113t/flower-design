@@ -33,8 +33,21 @@ async function loadReviews() {
         }
 
         const items = await response.json();
+        const examples = reviews.querySelectorAll("article");
+        const count = Math.min(items.length, examples.length);
+        if (count === 0) {
+            throw new Error("Немає відгуків для показу");
+        }
+
         reviews.textContent = "";
-        items.slice(0, 2).reverse().forEach(addReview);
+        for (let i = count - 1; i >= 0; i--) {
+            const example = examples[i];
+            addReview({
+                name: example.querySelector("h3").textContent,
+                body: example.querySelector("blockquote").textContent.trim()
+            });
+            reviews.firstElementChild.dataset.reviewId = items[i].id;
+        }
     } catch (error) {
         reviewStatus.textContent = "Не вдалося завантажити відгуки.";
     } finally {
