@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flower Design</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+
+  <body>
+    <header>
+        <img src="img/logo.png" alt="Flower Design">
+
+        <button class="menu-button" type="button" aria-label="Меню" aria-controls="main-nav" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav id="main-nav">
+            <ul>
+                <li><a href="#catalog">Каталог</a></li>
+                <li><a href="#about">Про нас</a></li>
+                <li><a href="#own-bouquet">Збери букет</a></li>
+                <li><a href="#contacts">Контакти</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Букет із кущових троянд “Довгоочікуване щастя”</h1>
+
+        <p>Ніжний та витончений шик у букеті з троянд - гарний вибір для коханої людини</p>
+      </div>
+      <div class="hero-images">
+        <img class="main-bouquet" src="img/main_bouquet.png" alt="Букет із кущових троянд">
+
+        <img class="upper-bouquet" src="img/upper_bouquet.png" alt="">
+        <img class="middle-bouquet" src="img/middle_bouquet.png" alt="">
+        <img class="lower-bouquet" src="img/lower_bouquet.png" alt="">
+
+        <img class="ellipse1" src="img/ellipse1.png" alt="">
+        <img class="ellipse2" src="img/ellipse2.png" alt="">
+        <img class="ellipse3" src="img/ellipse3.png" alt="">
+        <img class="ellipse4" src="img/ellipse4.png" alt="">
+      </div>
+    </section>
+
+    <nav class="categories">
+      <ul>
+        <li><a href="#"><img src="img/bouquets.png" alt=""><span>Букети</span></a></li>
+        <li><a href="#"><img src="img/natural_flowers.png" alt=""><span>Живі квіти</span></a></li>
+        <li id="own-bouquet"><a href="#"><img src="img/own_bouquet.png" alt=""><span>"Свій" букет</span></a></li>
+      </ul>
+    </nav>
+
+    <section class="about" id="about">
+      <div class="about-text">
+        <h2>Про нас</h2>
+
+        <p>Яких квітів тут лише немає! І садові, і польові, і кімнатні у глиняних горщиках. Очі розбігаються від такого достатку.</p>
+
+        <p>Тут представлена і багата колекція кімнатних рослин: кактуси різної форми та величини, ніжні фіалки, усипані квітами,
+        аспарагуси, фікуси.</p>
+      </div>
+
+      <div class="about-images">
+        <img class="about-bg" src="img/abstract_background.png" alt="">
+        <img class="about-women" src="img/women.png" alt="Команда Flower Design">
+      </div>
+    </section>
+
+    <section class="benefits">
+      <h2>Працюємо для вас</h2>
+      <ul>
+        <li><img src="img/constructor.png" alt="">Конструктор унікального букета</li>
+        <li><img src="img/delivery.png" alt="">Безкоштовна доставка по місту до 2-х годин</li>
+        <li><img src="img/availability.png" alt="">Наявність кімнатних рослин</li>
+        <li><img src="img/for_loved_ones.png" alt="">Вибір квітів для коханих, мам та друзів</li>
+      </ul>
+    </section>
+    
+    <section class="catalog" id="catalog">
+      <h2>Каталог</h2>
+      <p id="catalog-status" role="status" hidden></p>
+    </section>
+
+    <section class="reviews" id="reviews">
+      <h2>Відгуки</h2>
+
+      <div id="review-list">
+        <article>
+          <h3>Володимир</h3>
+          <blockquote>“Сам не фахівець з квітів, але дружині дуже сподобався оригінальний весняний
+            букет, зібраний із позитивним настроєм. Залишаю свій позитивний відгук магазину
+            на вул. Добровольчих батальйонів.”
+          </blockquote>
+        </article>
+
+        <article>
+          <h3>Людмила</h3>
+          <blockquote>“Замовляла квіти у неробочий час (увечері), але зі мною дуже оперативно
+            зв'язався співробітник та пообіцяв доставити букет вранці у призначений час. Так і
+            сталося, квіти були доставлені з точністю секунда в секунду, свіжі та красиві. Рекомендую.”
+          </blockquote>
+        </article>
+      </div>
+      <h3>Додати відгук:</h3>
+      <form id="review-form">
+        <label for="review-name">Ваше ім'я</label>
+        <input type="text" id="review-name" name="name" required placeholder="Ваше ім'я">
+
+        <label for="review-text">Ваш відгук</label>
+        <textarea id="review-text" name="review" required placeholder="Ваш відгук:"></textarea>
+
+        <button type="submit">Відправити</button>
+      </form>
+      <p id="review-status" role="status"></p>
+    </section>
+
+    <footer>
+      <div class="footer-brand">
+        <img src="img/logo.png" alt="Flower Design">
+        <p>Copyright © 2026</p>
+      </div>
+      <div class="footer-contacts" id="contacts">
+        <h3>Контакти</h3>
+        <address>
+          <p>(095) 000 00 00</p>
+          <p>(097) 000 00 00</p>
+          <p>Ми працюємо цілодобово</p>
+        </address>
+      </div>
+
+      <nav>
+        <h3>Інформація</h3>
+        <ul>
+          <li><a href="#">Про нас</a></li>
+          <li><a href="#">Хіт продажу</a></li>
+          <li><a href="#">Відгуки</a></li>
+          <li><a href="#">Доставка і оплата</a></li>
+        </ul>
+      </nav>
+
+      <nav>
+        <h3>Каталог</h3>
+        <ul>
+          <li><a href="#">Збери свій букет</a></li>
+          <li><a href="#">Живі квіти</a></li>
+          <li><a href="#">Кімнатні рослини</a></li>
+        </ul>
+      </nav>
+
+    </footer>
+    <script src="js/dom.js"></script>
+    <script src="js/api.js"></script>
+  </body>
+</html>
