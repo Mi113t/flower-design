@@ -12,9 +12,6 @@ async function loadCatalog() {
         }
 
         const items = await response.json();
-        if (!Array.isArray(items) || items.length === 0) {
-            throw new Error("Каталог порожній або має неправильний формат");
-        }
 
         renderCatalog(items);
     } catch (error) {
@@ -35,9 +32,8 @@ async function loadReviews() {
         const items = await response.json();
         const examples = reviews.querySelectorAll("article");
         const count = Math.min(items.length, examples.length);
-        if (count === 0) {
-            throw new Error("Немає відгуків для показу");
-        }
+        if (count === 0) 
+            return;
 
         reviews.textContent = "";
         for (let i = count - 1; i >= 0; i--) {
@@ -80,7 +76,7 @@ reviewForm.addEventListener("submit", async function (event) {
 
         addReview(await response.json());
         reviewForm.reset();
-        reviewStatus.textContent = "Демо-відгук додано до сторінки.";
+        reviewStatus.textContent = "Відгук додано до сторінки.";
     } catch (error) {
         reviewStatus.textContent = "Не вдалося надіслати відгук. Спробуйте ще раз.";
     } finally {
